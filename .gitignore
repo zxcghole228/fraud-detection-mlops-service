@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+.DS_Store
+input/*
+output/*
+!input/.gitkeep
+!output/.gitkeep
+train.csv
+test.csv

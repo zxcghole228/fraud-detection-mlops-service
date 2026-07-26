@@ -1,0 +1,7 @@
+{
+  "threshold": 0.29665917584815965,
+  "validation_f1": 0.8231089934479838,
+  "validation_average_precision": 0.876127618217428,
+  "best_iteration": 214,
+  "random_state": 42
+}

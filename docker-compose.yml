@@ -1,0 +1,7 @@
+services:
+  fraud-scoring:
+    build: .
+    image: fraud-scoring:latest
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
